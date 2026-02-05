@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List Application</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <h1 class="title">Todo List</h1>
+            
+            <!-- Input Form -->
+            <form id="todoForm" class="input-section">
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    class="task-input" 
+                    placeholder="Add a todo..."
+                    autocomplete="off"
+                >
+                <input 
+                    type="date" 
+                    id="dateInput" 
+                    class="date-input"
+                    placeholder="mm/dd/yyyy"
+                >
+                <button type="submit" class="add-btn">+</button>
+            </form>
+
+            <!-- Error Message -->
+            <div id="errorMessage" class="error-message"></div>
+
+            <!-- Filter and Delete All Section -->
+            <div class="action-section">
+                <div class="filter-container">
+                    <button class="filter-btn" id="filterBtn">FILTER</button>
+                    <div id="filterDropdown" class="filter-dropdown">
+                        <button class="filter-option" data-filter="all">All</button>
+                        <button class="filter-option" data-filter="completed">Completed</button>
+                        <button class="filter-option" data-filter="pending">Pending</button>
+                    </div>
+                </div>
+                <button class="delete-all-btn" id="deleteAllBtn">DELETE ALL</button>
+            </div>
+
+            <!-- Table Header -->
+            <div class="table-header">
+                <div class="header-item task-col">TASK</div>
+                <div class="header-item date-col">DUE DATE</div>
+                <div class="header-item status-col">STATUS</div>
+                <div class="header-item actions-col">ACTIONS</div>
+            </div>
+
+            <!-- Todo List -->
+            <div id="todoList" class="todo-list">
+                <div class="no-task">No task found</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
